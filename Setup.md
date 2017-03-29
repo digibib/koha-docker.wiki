@@ -44,5 +44,8 @@ docker run -d --name koha_docker \
 	-e KOHA_ADMINPASS=secret \
 	-t digibib/koha
 ```
-Please note that a lot of features will not work.
-For more info on environment and configuration please see [[Environment and Configuration]]
+Please note that a lot of features will not work out of the box. (Email, SMS).
+
+For more info on environment and configuration, please see [[Environment and Configuration]]
+
+For more info on usage, see [[Using the Koha Docker image]]
