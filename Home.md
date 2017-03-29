@@ -4,6 +4,8 @@ Koha-docker is a toolset to build a containerized (self-contained environment) v
 
 If you don't want to build the Docker image yourself we automatically build and push new versions of the image to [Docker Hub Registry](https://registry.hub.docker.com/u/digibib/koha/) from pushes to master branch on [this GitHub repository](https://github.com/digibib/koha-docker). New images are given tags that correspond to the git head revisions in the git repo. See the section [[Using the Koha Docker image]] for more information.
 
-[[Setup]]
-[[Using the Koha Docker image]]
-[[Development]]
+* [[System Overview]]
+* [[Setup]]
+* [[Development]]
+* [[Using the Koha Docker image]]
+* [[Troubleshooting]]
