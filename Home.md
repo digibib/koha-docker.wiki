@@ -8,6 +8,6 @@ If you don't want to build the Docker image yourself we automatically build and 
 * [[Setup]]
 * [[Environment and Configuration]]
 * [[Development]]
-* [[Patching/Building]]
+* [[Patching or Building]]
 * [[Using the Koha Docker image]]
 * [[Troubleshooting]]
