@@ -20,10 +20,12 @@ You can run everything in one container, but the recommended setup is to split K
 * A Docker Named Volume, meaning an isolated file/folder structure that can be mounted anywhere.
 * Typically mounted when starting mysql server : 
 ```
-docker run -d -v "koha_mysql_data:/var/lib/mysql" mysql:5.6.20```
+docker run -d -v "koha_mysql_data:/var/lib/mysql" mysql:5.6.20
+```
 
 ## Koha index data
 
 * Same as above, typically mounted when starting koha container
 ```
-docker run -d -v "koha_index:/var/lib/koha/myKoha" digibib/koha:<GITREF>```
+docker run -d -v "koha_index:/var/lib/koha/myKoha" digibib/koha:<GITREF>
+```
