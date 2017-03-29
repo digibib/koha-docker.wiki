@@ -8,7 +8,7 @@ You can run everything in one container, but the recommended setup is to split K
 ## Koha container
 
 * The running Koha code, including plack, REST API, SIP server and Zebra indexer.
-* It also includes a supervisor daemon to rule them all.
+* It also includes a supervisor daemon to rule them all. [[Using-the-Koha-Docker-image#supervisord]]
 * Connects to mysql server either via docker network or link to mysql server container.
 
 ## Mysql server
