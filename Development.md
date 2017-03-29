@@ -1,5 +1,3 @@
-# Development
-
 To use development mode, we recommend to use docker-compose and, optionally, Makefile.
 
 A quick setup of development:
@@ -31,4 +29,4 @@ to get environment up and running
 cd kohadev/docker-compose && source docker-compose.env && docker-compose -f common.yml -f dev.yml up -d
 ```
 
-for more info on configuration and ENV vars available read  
+for more info on configuration and ENV vars available read  [[Environment and Configuration]]
